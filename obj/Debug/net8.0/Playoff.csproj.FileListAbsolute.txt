@@ -1,0 +1,15 @@
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\bin\Debug\net8.0\Playoff.exe
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\bin\Debug\net8.0\Playoff.deps.json
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\bin\Debug\net8.0\Playoff.runtimeconfig.json
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\bin\Debug\net8.0\Playoff.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\bin\Debug\net8.0\Playoff.pdb
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\refint\Playoff.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.pdb
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\ref\Playoff.dll
+C:\Users\PC\OneDrive\Escritorio\C#\Playoff\obj\Debug\net8.0\Playoff.sourcelink.json

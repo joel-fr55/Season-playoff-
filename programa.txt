@@ -1,0 +1,40 @@
+public void Round2(){                                                           //metodo para Round 2
+        Console.WriteLine("\t\tROUND 2");
+        VS = "Versus: 7";
+        Versus("A", Ganador[2]);
+        Console.ReadKey();
+        
+        VS = "Versus: 8";
+        Versus("B", Ganador[3]);
+        Console.ReadKey();
+        
+        VS = "Versus: 9";
+        Versus(Ganador[4], Ganador[5]);
+        Console.ReadKey();
+        
+        VS = "Versus: 10";
+        Versus(Ganador[6], Ganador[7]);
+        Console.ReadKey();
+        
+    }
+
+    public void Semifinales()
+    {                                                           //metodo para Semifinales
+        Console.WriteLine("\t\tSEMIFINALES");
+        VS = "Versus: 11";
+        Versus(Ganador[8], Ganador[9]);
+        Console.ReadKey();
+
+        VS = "Versus: 12";
+        Versus(Ganador[10], Ganador[11]);
+        Console.ReadKey();
+
+    }//Fin del metodo Semifinales
+
+    public void Final()
+    {                                                           //metodo para Final
+        Console.WriteLine("\t\tWOLD SERIES");
+        VS = "Versus: 13";
+        Versus(Ganador[12], Ganador[13]);
+        Console.ReadKey();
+    }//fin del metodo Final

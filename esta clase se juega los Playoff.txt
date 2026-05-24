@@ -1,0 +1,15 @@
+//clase Playoff
+-crear la carpeta Playoff -bien
+-crear la clase Playoff -bien
+-crear las variables -bien
+--antes de recuerda asignar los nombres de la variable de la clase Clasificados
+
+-crear el metodo Contar() -bien
+-crear el metodo Versus() -bien
+
+-crear el metodo WildCard() -bien
+-crear el metodo Round1() -bien
+-crear el metodo Round2() -bien
+-crear el metodo SemiFinales()- bien
+
+-crear el metodo Final() -bien
